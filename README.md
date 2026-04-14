@@ -1,6 +1,6 @@
 # Alexandru Tatar
 
-CS student at **Hochschule Karlsruhe** and Werkstudent at **DACHSER SE** for the past year. Outside of uni and work I build side projects — mostly to try out things I don't get to use during the day.
+CS student at **Hochschule Karlsruhe** and working student at **DACHSER SE** for the past year. Outside of uni and work I build side projects — mostly to try out things I don't get to use during the day.
 
 ---
 
