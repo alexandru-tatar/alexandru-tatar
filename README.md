@@ -7,6 +7,17 @@
 
 Business Informatics student at **Hochschule Karlsruhe** and working student at **DACHSER SE** for the past year. Outside of uni and work I build side projects, mostly to try out things I don't get to use during the day.
 
+## Drive through my stack
+
+<a href="https://alexandru-tatar.github.io/alexandru-tatar/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/game-still.webp">
+    <img src="assets/game.webp" width="100%" alt="Night Shift, a browser game: a delivery truck drives through a night city whose roads are the lines of my tech stack">
+  </picture>
+</a>
+
+**[Play Night Shift in your browser](https://alexandru-tatar.github.io/alexandru-tatar/)**: an open world built from the map below. Take the truck, light all 53 stops and find the 3 hidden ones. Works on phones too.
+
 ## Stack
 
 <picture>

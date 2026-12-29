@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds the animated SVGs and the clickable stops in README.md.
+"""Builds the animated SVGs, the clickable stops in README.md and the game world.
 
     uv run --with fonttools scripts/build_assets.py
 
@@ -477,6 +477,31 @@ def readme_stops():
     return "\n\n".join(out)
 
 
+# --------------------------------------------------------------- game world
+
+HIDDEN = {"ESLint": (965, 265), "Nunjucks": (60, 335), "Gitleaks": (150, 855)}  # off-road stops
+
+
+def world():
+    """The transit map as data: docs/game.js turns its lines into roads."""
+    places = DESKTOP["stations"] | {name: (x, y, "down") for name, (x, y) in HIDDEN.items()}
+    stations = []
+    for name, (x, y, label) in places.items():
+        icon = ICONS.get(name)
+        stations.append({
+            "name": name, "x": x, "y": y, "label": label, "line": next(k for k, names in STOPS.items() if name in names),
+            "url": LINKS[name], "big": name in INTERCHANGES, "hidden": name in HIDDEN,
+            **({"icon": icon["path"], "color": COLOR_FIX.get(name, icon["color"])} if icon
+               else {"text": MONOGRAMS[name]}),
+        })
+    return {
+        "lines": {k: {"color": c, "name": n} for k, (c, n) in LINES.items()},
+        "routes": [{"line": k, "points": points, "path": rounded(points)[0]}
+                   for k, routes in DESKTOP["routes"].items() for points in routes],
+        "stations": stations,
+    }
+
+
 if __name__ == "__main__":
     files = {"hero.svg": hero(False), "hero-mobile.svg": hero(True),
              "stack.svg": stack_map(DESKTOP), "stack-mobile.svg": stack_map(MOBILE)}
@@ -487,6 +512,7 @@ if __name__ == "__main__":
     for name, content in files.items():
         (OUT / name).parent.mkdir(parents=True, exist_ok=True)
         (OUT / name).write_text(content)
+    (ROOT / "docs" / "world.json").write_text(json.dumps(world(), separators=(",", ":")))
     readme = ROOT / "README.md"
     start, end = "<!-- stops:start -->", "<!-- stops:end -->"
     before, rest = readme.read_text().split(start)
