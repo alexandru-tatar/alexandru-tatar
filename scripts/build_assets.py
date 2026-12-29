@@ -466,13 +466,14 @@ def sign(key):
 
 
 def readme_stops():
+    # <picture> keeps GitHub from linking the sign to its file, which would block the toggle
     out = []
     for key, names in STOPS.items():
         links = "\n".join(
             f'<a href="{LINKS[name]}"><img src="assets/stops/{slug(name)}.svg" width="92" alt="{name}"></a>'
             for name in names)
-        out.append(f'<details>\n<summary><img src="assets/lines/{key}.svg" height="30" align="middle" '
-                   f'alt="{LINES[key][1]}"> &nbsp;{len(names)} stops</summary>\n<br>\n{links}\n<br><br>\n</details>')
+        out.append(f'<details>\n<summary><picture><img src="assets/lines/{key}.svg" height="30" align="middle" '
+                   f'alt="{LINES[key][1]}"></picture> &nbsp;{len(names)} stops</summary>\n<br>\n{links}\n<br><br>\n</details>')
     return "\n\n".join(out)
 
 

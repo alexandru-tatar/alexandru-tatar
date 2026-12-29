@@ -18,7 +18,7 @@ Business Informatics student at **Hochschule Karlsruhe** and working student at 
 
 <!-- stops:start -->
 <details>
-<summary><img src="assets/lines/web.svg" height="30" align="middle" alt="Frontend"> &nbsp;10 stops</summary>
+<summary><picture><img src="assets/lines/web.svg" height="30" align="middle" alt="Frontend"></picture> &nbsp;10 stops</summary>
 <br>
 <a href="https://www.typescriptlang.org"><img src="assets/stops/typescript.svg" width="92" alt="TypeScript"></a>
 <a href="https://react.dev"><img src="assets/stops/react.svg" width="92" alt="React"></a>
@@ -34,7 +34,7 @@ Business Informatics student at **Hochschule Karlsruhe** and working student at 
 </details>
 
 <details>
-<summary><img src="assets/lines/node.svg" height="30" align="middle" alt="Node backend"> &nbsp;7 stops</summary>
+<summary><picture><img src="assets/lines/node.svg" height="30" align="middle" alt="Node backend"></picture> &nbsp;7 stops</summary>
 <br>
 <a href="https://nodejs.org"><img src="assets/stops/node-js.svg" width="92" alt="Node.js"></a>
 <a href="https://bun.sh"><img src="assets/stops/bun.svg" width="92" alt="Bun"></a>
@@ -47,7 +47,7 @@ Business Informatics student at **Hochschule Karlsruhe** and working student at 
 </details>
 
 <details>
-<summary><img src="assets/lines/api.svg" height="30" align="middle" alt="APIs and messaging"> &nbsp;5 stops</summary>
+<summary><picture><img src="assets/lines/api.svg" height="30" align="middle" alt="APIs and messaging"></picture> &nbsp;5 stops</summary>
 <br>
 <a href="https://developer.mozilla.org/en-US/docs/Glossary/REST"><img src="assets/stops/rest.svg" width="92" alt="REST"></a>
 <a href="https://graphql.org"><img src="assets/stops/graphql.svg" width="92" alt="GraphQL"></a>
@@ -58,7 +58,7 @@ Business Informatics student at **Hochschule Karlsruhe** and working student at 
 </details>
 
 <details>
-<summary><img src="assets/lines/java.svg" height="30" align="middle" alt="Java backend"> &nbsp;10 stops</summary>
+<summary><picture><img src="assets/lines/java.svg" height="30" align="middle" alt="Java backend"></picture> &nbsp;10 stops</summary>
 <br>
 <a href="https://dev.java"><img src="assets/stops/java.svg" width="92" alt="Java"></a>
 <a href="https://gradle.org"><img src="assets/stops/gradle.svg" width="92" alt="Gradle"></a>
@@ -74,7 +74,7 @@ Business Informatics student at **Hochschule Karlsruhe** and working student at 
 </details>
 
 <details>
-<summary><img src="assets/lines/python.svg" height="30" align="middle" alt="Python backend"> &nbsp;7 stops</summary>
+<summary><picture><img src="assets/lines/python.svg" height="30" align="middle" alt="Python backend"></picture> &nbsp;7 stops</summary>
 <br>
 <a href="https://www.python.org"><img src="assets/stops/python.svg" width="92" alt="Python"></a>
 <a href="https://docs.astral.sh/uv/"><img src="assets/stops/uv.svg" width="92" alt="uv"></a>
@@ -87,7 +87,7 @@ Business Informatics student at **Hochschule Karlsruhe** and working student at 
 </details>
 
 <details>
-<summary><img src="assets/lines/id.svg" height="30" align="middle" alt="Identity"> &nbsp;5 stops</summary>
+<summary><picture><img src="assets/lines/id.svg" height="30" align="middle" alt="Identity"></picture> &nbsp;5 stops</summary>
 <br>
 <a href="https://openid.net/developers/how-connect-works/"><img src="assets/stops/oidc.svg" width="92" alt="OIDC"></a>
 <a href="https://www.keycloak.org"><img src="assets/stops/keycloak.svg" width="92" alt="Keycloak"></a>
@@ -98,7 +98,7 @@ Business Informatics student at **Hochschule Karlsruhe** and working student at 
 </details>
 
 <details>
-<summary><img src="assets/lines/ops.svg" height="30" align="middle" alt="Infrastructure"> &nbsp;9 stops</summary>
+<summary><picture><img src="assets/lines/ops.svg" height="30" align="middle" alt="Infrastructure"></picture> &nbsp;9 stops</summary>
 <br>
 <a href="https://www.docker.com"><img src="assets/stops/docker.svg" width="92" alt="Docker"></a>
 <a href="https://nginx.org"><img src="assets/stops/nginx.svg" width="92" alt="nginx"></a>
